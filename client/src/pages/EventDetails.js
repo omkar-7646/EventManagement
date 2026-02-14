@@ -3,7 +3,7 @@ import axios from "axios";
 import { useParams } from "react-router-dom";
 import { AuthContext } from "../context/AuthContext";
 
-const API = "http://localhost:5000/api";
+const API = "https://eventmanagement-cnil.onrender.com/api";
 
 function EventDetails() {
   const { id } = useParams();

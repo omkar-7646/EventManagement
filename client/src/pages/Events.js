@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import EventCard from "../components/EventCard";
 
-const API = "http://localhost:5000/api";
+const API = "https://eventmanagement-cnil.onrender.com/api";
 
 function Events() {
   const [events, setEvents] = useState([]);

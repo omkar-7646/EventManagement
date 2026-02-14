@@ -3,7 +3,7 @@ import axios from "axios";
 import { AuthContext } from "../context/AuthContext";
 import { useNavigate } from "react-router-dom";
 
-const API = "http://localhost:5000/api";
+const API = "https://eventmanagement-cnil.onrender.com/api";
 
 function Login() {
   const [form, setForm] = useState({});
